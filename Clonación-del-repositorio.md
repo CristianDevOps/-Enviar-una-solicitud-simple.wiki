@@ -1,4 +1,4 @@
-# Clonar este repositorio utilizando la línea de comando
+## Clonar este repositorio utilizando la línea de comando
 
 1.  En GitHub, debes dirigirte a la página principal del repositorio
  [Visitar la página principal](https://github.com/CristianDevOps/-Enviar-una-solicitud-simple)
