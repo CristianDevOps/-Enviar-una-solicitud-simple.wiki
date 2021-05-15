@@ -1,6 +1,6 @@
 ## Soluciones
 
-**¿No me importo la bibloteca HTTP: Volley?**
+**¿No me importo la bibloteca HTTP: Volley, luego de clonarlo y haberlo importado desde GitHub?**
 
 1 - Vale, tranquilo.. lo más posible es que GitHub no me suba este modulo de biblioteca 
 importado desde GitHub, por lo que tenes que agregar la dependencia de Volley al archivo **build.gradle** de tu app: 
