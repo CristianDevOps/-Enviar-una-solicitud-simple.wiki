@@ -12,4 +12,4 @@ Todo el desarrollo se realiza siempre para las plataformas/arquitecturas qué so
 
 * [Clonación del repositorio](https://github.com/CristianDevOps/-Enviar-una-solicitud-simple/wiki/Clonaci%C3%B3n-del-repositorio)
 * [Importar este repositorio desde GitHub hacia Android Studio](https://github.com/CristianDevOps/-Enviar-una-solicitud-simple/wiki/Importar-este-repositorio-desde-GitHub-hacia-Android-Studio)
-* [Configuración del proyecto]()
+* [Soluciones del proyecto]()
