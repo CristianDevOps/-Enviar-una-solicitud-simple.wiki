@@ -20,10 +20,3 @@
 
 
 7. Presiona **Enter** para proceder a la clonación.
-
-`$ git clone https://github.com/CristianDevOps/-Enviar-una-solicitud-simple.git
-> Cloning into `-Enviar-una-solicitud-simple`...
-> remote: Counting objects: 10, done.
-> remote: Compressing objects: 100% (8/8), done.
-> remove: Total 10 (delta 1), reused 10 (delta 1)
-> Unpacking objects: 100% (10/10), done.`
