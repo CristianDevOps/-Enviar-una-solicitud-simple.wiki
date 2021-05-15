@@ -4,7 +4,7 @@
 
 ## Requerimientos de importación al IDE
 
-Todo el desarrollo se realiza siempre para las plataformas/arquitecturas qué soporten del [IDE-Android Studio](https://developer.android.com/) en la maquina determinada.  
+Todo el desarrollo se realiza siempre para las plataformas/arquitecturas qué soporten el IDE-Android Studio en el sistema determinada.  
 
  * [Ver los requisitos del sistema, fuentes de descargas](https://github.com/CristianDevOps/-Enviar-una-solicitud-simple/wiki/Ver-los-requisitos-del-sistema,-fuentes-de-descargas) 
 
