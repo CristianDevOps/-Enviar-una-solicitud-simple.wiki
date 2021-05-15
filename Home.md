@@ -6,6 +6,8 @@
 
 Todo el desarrollo se realiza siempre para las plataformas/arquitecturas qué soporten del [IDE-Android Studio](https://developer.android.com/) en la maquina determinada.  
 
+ * [Ver los requisitos del sistema, fuentes de descargas]() 
+
 ## Páginas Wiki
 
 * [Clonación del repositorio]()
