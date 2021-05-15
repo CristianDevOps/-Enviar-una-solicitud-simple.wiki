@@ -1,4 +1,4 @@
-# Enviar una solicitud simple #Home Woki
+# Enviar una solicitud simple | #Home Wiki
 
 ¡Bienvenido la wiki de este test unitario de [@CristianDevOps](https://github.com/CristianDevOps)! este es el repositorio de la **guía de importación del proyecto sobre las diferentes plataforma, los requerimientos a tener en cuenta y configuración.**
 
