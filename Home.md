@@ -9,5 +9,5 @@ Todo el desarrollo se realiza siempre para las plataformas/arquitecturas qué so
 ## Páginas Wiki
 
 * [Clonación del repositorio]()
-* [Importación de la fuente de descarga clonada]
-* Configuración del proyecto
+* [Importación de la fuente de descarga clonada]()
+* [Configuración del proyecto]()
