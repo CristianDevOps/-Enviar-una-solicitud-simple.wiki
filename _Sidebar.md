@@ -1,0 +1,2 @@
+* [Home](https://github.com/CristianDevOps/-Enviar-una-solicitud-simple/wiki)
+* [Ver los requisitos del sistema, fuentes de descargas](https://github.com/CristianDevOps/-Enviar-una-solicitud-simple/wiki/Ver-los-requisitos-del-sistema,-fuentes-de-descargas)
