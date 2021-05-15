@@ -10,6 +10,6 @@ Todo el desarrollo se realiza siempre para las plataformas/arquitecturas qué so
 
 ## Páginas Wiki
 
-* [Clonación del repositorio]()
+* [Clonación del repositorio](https://github.com/CristianDevOps/-Enviar-una-solicitud-simple/wiki/Clonaci%C3%B3n-del-repositorio)
 * [Importación de la fuente de descarga clonada]()
 * [Configuración del proyecto]()
