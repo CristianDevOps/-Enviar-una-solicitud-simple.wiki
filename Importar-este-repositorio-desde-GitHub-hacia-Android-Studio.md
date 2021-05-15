@@ -1,4 +1,4 @@
-## Como importar el repositorio 'Enviar una solicitud simple', luego de su clonación local como proyecto:
+## Como importar el repositorio 'Enviar una solicitud simple', luego de su clonación local como proyecto en Android Studio:
 
 1. Inicia Android Studio y cierra los proyectos de Android Studio abiertos: **File -> Close Project** en caso de tener uno abierto.
 
