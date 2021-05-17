@@ -1,4 +1,4 @@
-## Soluciones
+## Errores comunes a encontrar:
 
 **¿No me importo la bibloteca HTTP: Volley, luego de clonarlo y haberlo importado desde GitHub?**
 
